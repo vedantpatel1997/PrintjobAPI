@@ -1,0 +1,6 @@
+@PrintjobAPI_HostAddress = http://localhost:5287
+
+GET {{PrintjobAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
